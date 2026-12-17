@@ -56,7 +56,7 @@ export function Gallery() {
     <div className="space-y-10">
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-5 pb-6 border-b border-[#242824]/12">
         <div
-          role="tablist"
+          role="group"
           aria-label="Filter projects by landscaping discipline"
           className="flex flex-wrap items-center gap-2"
         >
@@ -65,9 +65,8 @@ export function Gallery() {
             return (
               <button
                 key={category}
-                role="tab"
                 type="button"
-                aria-selected={isActive}
+                aria-pressed={isActive}
                 onClick={() => setActiveCategory(category)}
                 className={`min-h-[42px] px-4 py-2 text-sm font-medium rounded-[3px] transition-colors whitespace-nowrap ${
                   isActive
