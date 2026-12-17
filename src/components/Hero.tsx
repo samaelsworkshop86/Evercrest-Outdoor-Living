@@ -57,7 +57,7 @@ export function Hero({
       className={`relative w-full overflow-hidden bg-[#142B23] flex flex-col justify-center ${
         fullScreen
           ? 'h-[72svh] min-h-[520px] max-h-[760px] pt-24 pb-16'
-          : 'h-[46svh] md:h-[42svh] min-h-[380px] max-h-[480px] pt-28 pb-12'
+          : 'h-[58svh] min-h-[560px] max-h-[600px] pt-24 pb-10'
       }`}
     >
       <motion.div
@@ -96,7 +96,7 @@ export function Hero({
             </p>
           )}
 
-          <h1 className="font-serif font-normal text-white text-[clamp(2.65rem,5.5vw,4.75rem)] leading-[1.04] tracking-[-0.01em]">
+          <h1 className={`font-serif font-normal text-white leading-[1.04] tracking-[-0.01em] ${fullScreen ? 'text-[clamp(2.65rem,5.5vw,4.75rem)]' : 'text-[clamp(2.35rem,4vw,3.5rem)]'}`}>
             {headline}
             {headlineBreak && (
               <>
