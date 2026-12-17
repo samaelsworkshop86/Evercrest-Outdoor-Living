@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://samaelsworkshop86.github.io/Evercrest-Outdoor-Living/sitemap.xml
