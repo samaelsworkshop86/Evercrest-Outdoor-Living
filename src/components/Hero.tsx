@@ -56,8 +56,8 @@ export function Hero({
       ref={containerRef}
       className={`relative w-full overflow-hidden bg-[#142B23] flex flex-col justify-center ${
         fullScreen
-          ? 'min-h-[calc(100vh)] pt-24 pb-20'
-          : 'min-h-[54vh] md:min-h-[60vh] pt-28 pb-16'
+          ? 'h-[72svh] min-h-[520px] max-h-[760px] pt-24 pb-16'
+          : 'h-[46svh] md:h-[42svh] min-h-[380px] max-h-[480px] pt-28 pb-12'
       }`}
     >
       <motion.div
